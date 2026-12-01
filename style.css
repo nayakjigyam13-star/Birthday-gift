@@ -113,6 +113,8 @@ section h2 {
     line-height: 2;
     white-space: pre-line;
     font-size: 18px;
+    color: #80002A;
+    font-weight: bold;
 }
 
 .hidden {
