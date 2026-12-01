@@ -197,3 +197,10 @@ section h2 {
     text-shadow: 0 1px 2px #ffc0cb;
     line-height: 1.8;
 }
+#letterText {
+    color: #80002A !important;
+    font-weight: 800 !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
