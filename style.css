@@ -1,0 +1,189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff0f5;
+    color: #7a1745;
+    text-align: center;
+}
+
+header {
+    min-height: 90vh;
+    padding: 60px 20px;
+    background: linear-gradient(
+        135deg, #ff4f87, #8e245d, #4b123e
+    );
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1 {
+    font-size: clamp(35px, 8vw, 65px);
+}
+
+.big-heart {
+    font-size: 100px;
+    color: #ffb6d0;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+button {
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    background: #ffb6d0;
+    color: #77143f;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+section {
+    padding: 65px 20px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.message p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    width: min(300px, 90%);
+    margin: 20px auto;
+    box-shadow: 0 5px 20px #e8a2bb;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.photos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photos img {
+    width: min(260px, 85%);
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #dba0b8;
+}
+
+.letter {
+    background: #ffe0eb;
+}
+
+#letterText {
+    max-width: 550px;
+    margin: 25px auto;
+    line-height: 2;
+    white-space: pre-line;
+    font-size: 18px;
+}
+
+.hidden {
+    display: none;
+}
+
+.final {
+    background: linear-gradient(135deg, #8e245d, #ff4f87);
+    color: white;
+}
+
+.final h1 {
+    margin-bottom: 20px;
+}
+
+@media(max-width: 600px) {
+    header {
+        min-height: 80vh;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+
+/* NEW LOVE FRONT PAGE */
+
+.welcome {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff4f87, #8e245d, #4b123e);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.welcome h1 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+.answer-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.yes-btn {
+    background: #ffb6d0;
+    color: #77143f;
+}
+
+.no-btn {
+    background: white;
+    color: #77143f;
+    z-index: 100;
+}
+
+.hidden-page {
+    display: none;
+}
